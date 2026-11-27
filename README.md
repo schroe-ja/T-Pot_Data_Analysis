@@ -6,6 +6,10 @@ For some scripts it is neccessary to download the URLhaus and Malware Bazaar FUL
 
 We want to make a small project which creates new datasets to our current features. Furthermore, we want to add a ground truth dataset. We also want to create a better benign dataset.
 
+## Zenodo 
+The dataset is also available at zenodo. The `network_traffic.csv` files from every scenario are not uploaded there.
+https://zenodo.org/records/24591903
+
 ## BibTeX entry
 Please cite this project using the following bibtex entry: <br>
 [![Generic badge](https://img.shields.io/badge/Peer%20Reviewed-Yes-green.svg)](https://shields.io/)
